@@ -238,7 +238,7 @@
 
 <script setup>
 import { computed } from "vue";
-import { projects } from "~/data/projects";
+import { projects } from "~/data/energy-saving-label-no-5/energy-saving-label-no-5";
 import {
   PanelsTopLeft,
   Figma,

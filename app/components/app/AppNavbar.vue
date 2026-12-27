@@ -1,6 +1,6 @@
 <template>
   <header
-    class="sticky top-0 z-50 border-b border-portfolio-border bg-white/95 backdrop-blur-md"
+    class="sticky top-0 z-50 border-b border-portfolio-border bg-white/95 backdrop-blur-md shadow-sm"
   >
     <nav
       class="mx-auto flex h-[68px] w-full max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12"
@@ -120,7 +120,7 @@ const navigation = [
   },
   {
     label: "About Me",
-    to: "/about",
+    to: "/about-me",
   },
   {
     label: "Projects",

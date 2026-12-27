@@ -76,9 +76,7 @@ export const projects = [
       // ======================================
       objectives: [
         "Move the label application process from manual submissions to a digital system.",
-
         "Make the application process more convenient for users.",
-
         "Centralize the collection and management of label application information.",
       ],
 
@@ -90,11 +88,8 @@ export const projects = [
           title: "UX/UI Design",
           items: [
             "Designed interfaces based on requirements and system workflows.",
-
             "Created interactive prototypes in Figma.",
-
             "Used Flowbite as a design system reference.",
-
             "Maintained visual consistency across different user roles.",
           ],
         },
@@ -102,9 +97,7 @@ export const projects = [
           title: "Front-end Development",
           items: [
             "Developed assigned front-end features using Nuxt.js and JavaScript.",
-
             "Implemented interfaces with Tailwind CSS.",
-
             "Coordinated tasks and communication using ClickUp and Google Chat.",
           ],
         },
@@ -166,62 +159,105 @@ export const projects = [
           "Label Collection",
           "Additional Label Quota",
         ],
+
+        // ======================================
+        // EXAMPLE: PRODUCT REGISTRATION FLOW
+        // ======================================
+        example: {
+          title: "Product Registration Flow",
+
+          description:
+            "The Energy Saving Label No. 5 System consists of multiple interconnected workflows across different user roles. To provide a closer look at the user experience, this section focuses on the Product Registration Flow as a representative example.",
+
+          overview:
+            "This flow illustrates how entrepreneurs navigate the product registration process, from entering product information to submitting the required details. The user flow diagram outlines the process, while the interactive prototype demonstrates the intended interface interactions.",
+
+          // BaseImageSlot.vue
+          image: {
+            src: "/images/projects/energy-saving-label-no-5/user-flow-product-register.svg",
+            label: "Product Registration User Flow",
+            hint: "Product registration user flow diagram",
+          },
+
+          // BaseVideoSlot.vue
+          video: {
+            type: "youtube",
+            id: "DsDjHiGbSsI",
+            title: "Product Registration Interactive Prototype Demo",
+            hint: "Product registration interactive prototype demonstration",
+          },
+        },
       },
 
       // ======================================
       // 09. PROJECT GALLERY
       // ======================================
-      // เว้น src เป็น "" เพื่อแสดง Placeholder
-      // เมื่อมีรูปภาพแล้วให้ใส่ Path ของรูป
+      // ใช้ร่วมกับ BaseImageSlot.vue
       //
-      // ตัวอย่าง:
-      // src: "/images/projects/dede/overview.webp"
+      // หากยังไม่มีรูปภาพ:
+      // src: ""
+      //
+      // เมื่อมีรูปภาพ:
+      // src: "/images/projects/..."
       // ======================================
-
       gallery: {
-        // ภาพรวมของระบบ
+        // --------------------------------------
+        // ABOUT PROJECT
+        // --------------------------------------
         overview: {
           src: "/images/projects/energy-saving-label-no-5/use-case-diagram.svg",
           label: "Use Case Diagram",
           hint: "Suggested: a wide screenshot showing the main interface",
         },
 
-        // ภาพแสดงปัญหาของกระบวนการเดิม
+        // --------------------------------------
+        // PROBLEM STATEMENT
+        // --------------------------------------
         painPoints: {
           src: "/images/projects/energy-saving-label-no-5/manual-process.svg",
           label: "Previous process / problem context",
           hint: "Suggested: a before-process diagram or anonymized workflow",
         },
 
-        // ภาพ Figma Prototype
+        // --------------------------------------
+        // MY ROLE & RESPONSIBILITIES
+        // --------------------------------------
         prototype: {
-          src: "",
+          src: "/images/projects/energy-saving-label-no-5/responsibilities.svg",
           label: "Figma prototype",
           hint: "Suggested: a collage of key prototype screens",
         },
 
-        // ภาพ User Flow Diagram
+        // --------------------------------------
+        // USER FLOW (OPTIONAL)
+        // --------------------------------------
         workflow: {
           src: "",
           label: "Application user flow",
           hint: "Suggested: the full user-flow diagram",
         },
 
-        // ภาพ Tab Navigation
+        // --------------------------------------
+        // KEY DESIGN SOLUTION 01
+        // --------------------------------------
         tabs: {
-          src: "/images/projects/energy-saving-label-no-5/tab-based-workflow/01.svg",
+          src: "/images/projects/energy-saving-label-no-5/tab-based-workflow.gif",
           label: "Tab-based application interface",
           hint: "Suggested: screenshot showing the application stages",
         },
 
-        // ภาพ UI ของแต่ละ Actor
+        // --------------------------------------
+        // KEY DESIGN SOLUTION 02
+        // --------------------------------------
         roles: {
           src: "/images/projects/energy-saving-label-no-5/multi-actor-interface.svg",
           label: "Interfaces for different user roles",
           hint: "Suggested: two or three screens side by side",
         },
 
-        // ภาพขั้นตอนการขอโควตาฉลากเพิ่มเติม
+        // --------------------------------------
+        // KEY DESIGN SOLUTION 03
+        // --------------------------------------
         quota: {
           src: "",
           label: "Additional label quota flow",
@@ -245,9 +281,9 @@ export const projects = [
     },
   },
 
-  // // ======================================
-  // // PROJECT 02: SADUAKSAK
-  // // ======================================
+  // ======================================
+  // PROJECT 02: SADUAKSAK
+  // ======================================
   // {
   //   id: 2,
   //   slug: "saduaksak",
@@ -259,9 +295,9 @@ export const projects = [
   //   featured: true,
   // },
 
-  // // ======================================
-  // // PROJECT 03: TAXMAI
-  // // ======================================
+  // ======================================
+  // PROJECT 03: TAXMAI
+  // ======================================
   // {
   //   id: 3,
   //   slug: "taxmai",

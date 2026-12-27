@@ -22,42 +22,42 @@
           class="h-auto w-full object-contain"
         />
       </div>
-<div
-  class="mt-10 grid gap-5 border-y border-portfolio-border py-6 text-left sm:grid-cols-3"
->
-  <!-- Role -->
-  <div>
-    <p class="text-xs text-portfolio-muted">Role</p>
-    <p class="mt-2 text-sm font-semibold">{{ detail.role }}</p>
-  </div>
-
-  <!-- Company -->
-  <div>
-    <p class="text-xs text-portfolio-muted">Company</p>
-    <p class="mt-2 text-sm font-semibold">{{ detail.organization }}</p>
-  </div>
-
-  <!-- Timeline -->
-  <div>
-    <p class="text-xs text-portfolio-muted">Timeline</p>
-    <p class="mt-2 text-sm font-semibold">{{ detail.date }}</p>
-  </div>
-
-  <!-- Tools & Technologies -->
-  <div class="sm:col-span-3">
-    <p class="text-xs text-portfolio-muted">Tools & Technologies</p>
-
-    <div class="mt-2 flex flex-wrap gap-3">
-      <span
-        v-for="tool in detail.tools"
-        :key="tool"
-        class="whitespace-nowrap rounded-full border border-portfolio-border px-2 py-1 text-sm"
+      <div
+        class="mt-10 grid gap-5 border-y border-portfolio-border py-6 text-left sm:grid-cols-3"
       >
-        {{ tool }}
-      </span>
-    </div>
-  </div>
-</div>
+        <!-- Role -->
+        <div>
+          <p class="text-xs text-portfolio-muted">Role</p>
+          <p class="mt-2 text-sm font-semibold">{{ detail.role }}</p>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <p class="text-xs text-portfolio-muted">Company</p>
+          <p class="mt-2 text-sm font-semibold">{{ detail.organization }}</p>
+        </div>
+
+        <!-- Timeline -->
+        <div>
+          <p class="text-xs text-portfolio-muted">Timeline</p>
+          <p class="mt-2 text-sm font-semibold">{{ detail.date }}</p>
+        </div>
+
+        <!-- Tools & Technologies -->
+        <div class="sm:col-span-3">
+          <p class="text-xs text-portfolio-muted">Tools & Technologies</p>
+
+          <div class="mt-2 flex flex-wrap gap-3">
+            <span
+              v-for="tool in detail.tools"
+              :key="tool"
+              class="whitespace-nowrap rounded-full border border-portfolio-border px-2 py-1 text-sm"
+            >
+              {{ tool }}
+            </span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <main class="mx-auto max-w-5xl px-5 pb-24 sm:px-8 md:pb-32">
@@ -82,7 +82,7 @@
             >{{ actor }}</span
           >
         </div>
-        <ImageSlot class="mt-10 p-4" :image="detail.gallery.overview" />
+        <BaseImageSlot class="mt-10 p-4" :image="detail.gallery.overview" />
       </section>
 
       <!-- 03 / PROBLEM -->
@@ -109,7 +109,7 @@
             </p>
           </article>
         </div>
-        <ImageSlot class="mt-8 p-4" :image="detail.gallery.painPoints" />
+        <BaseImageSlot class="mt-8 p-4" :image="detail.gallery.painPoints" />
       </section>
 
       <!-- 04 / OBJECTIVES -->
@@ -159,7 +159,7 @@
             </ul>
           </article>
         </div>
-        <ImageSlot class="mt-8" :image="detail.gallery.prototype" />
+        <BaseImageSlot class="mt-10 p-4" :image="detail.gallery.prototype" />
       </section>
 
       <!-- 06 / CHALLENGES -->
@@ -198,19 +198,24 @@
                 {{ solution.description }}
               </p>
             </div>
-            <ImageSlot :image="solutionImages[i]" compact />
+            <BaseImageSlot :image="solutionImages[i]" compact />
           </article>
         </div>
       </section>
 
-      <!-- 08 / USER FLOW -->
+      <!-- ====================================== -->
+      <!-- 07 / USER FLOW -->
       <section class="border-t border-portfolio-border py-12 md:py-20">
         <SectionTitle number="07" title="User Flow" />
+
+        <!-- User Flow Overview -->
         <p
           class="max-w-3xl text-sm leading-8 text-portfolio-muted md:text-base"
         >
           {{ detail.userflow.description }}
         </p>
+
+        <!-- User Flow Steps -->
         <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div
             v-for="(step, i) in detail.userflow.steps"
@@ -219,12 +224,72 @@
           >
             <span
               class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-portfolio-surface text-sm font-semibold"
-              >{{ pad(i + 1) }}</span
             >
-            <p class="text-sm font-medium">{{ step }}</p>
+              {{ pad(i + 1) }}
+            </span>
+
+            <p class="text-sm font-medium">
+              {{ step }}
+            </p>
           </div>
         </div>
-        <ImageSlot class="mt-8" :image="detail.gallery.workflow" />
+
+        <!-- ====================================== -->
+        <!-- EXAMPLE USER FLOW -->
+        <!-- ====================================== -->
+        <div class="mt-16 md:mt-24">
+          <!-- Section Header -->
+          <div class="mb-10">
+            <p
+              class="mb-3 text-xs font-medium uppercase tracking-widest text-portfolio-muted"
+            >
+              A Closer Look at the Workflow
+            </p>
+
+            <h3 class="text-2xl font-bold tracking-tight md:text-3xl">
+              {{ detail.userflow.example.title }}
+            </h3>
+
+            <p
+              class="mt-5 max-w-3xl text-sm leading-8 text-portfolio-muted md:text-base"
+            >
+              {{ detail.userflow.example.description }}
+            </p>
+
+            <p
+              class="mt-4 max-w-3xl text-sm leading-8 text-portfolio-muted md:text-base"
+            >
+              {{ detail.userflow.example.overview }}
+            </p>
+          </div>
+
+          <!-- ====================================== -->
+          <!-- USER FLOW DIAGRAM -->
+          <!-- ====================================== -->
+          <div>
+            <div class="mb-5 flex items-center gap-3">
+              <h4 class="text-lg font-semibold">User Flow Diagram</h4>
+            </div>
+            <BaseImageSlot class="p-4" :image="detail.userflow.example.image" />
+          </div>
+
+          <!-- ====================================== -->
+          <!-- INTERACTIVE PROTOTYPE DEMO -->
+          <!-- ====================================== -->
+          <div class="mt-12 md:mt-16">
+            <div class="mb-5 flex items-center gap-3">
+              <span
+                class="flex h-9 w-9 items-center justify-center rounded-full bg-portfolio-surface text-xs font-semibold"
+              >
+                02
+              </span>
+
+              <h4 class="text-lg font-semibold">Interactive Prototype Demo</h4>
+            </div>
+
+            <BaseVideoSlot :video="detail.userflow.example.video" />
+          </div>
+        </div>
       </section>
     </main>
   </div>
@@ -232,7 +297,7 @@
 
 <script setup>
 import { computed, defineComponent, h } from "vue";
-import { projects } from "~/data/projects";
+import { projects } from "~/data/projects.js";
 
 definePageMeta({ layout: "default" });
 
@@ -268,69 +333,6 @@ const SectionTitle = defineComponent({
           props.title,
         ),
       ]);
-  },
-});
-
-const ImageSlot = defineComponent({
-  props: { image: { type: Object, required: true }, compact: Boolean },
-  setup(props, { attrs }) {
-    return () =>
-      h(
-        "figure",
-        {
-          ...attrs,
-          class: [
-            "overflow-hidden rounded-xl border border-portfolio-border bg-portfolio-surface",
-            attrs.class,
-          ],
-        },
-        [
-          props.image.src
-            ? h("img", {
-                src: props.image.src,
-                alt: props.image.label,
-                loading: "lazy",
-                class: "h-auto w-full object-contain",
-              })
-            : h(
-                "div",
-                {
-                  class: [
-                    "flex flex-col items-center justify-center px-6 text-center",
-                    props.compact ? "min-h-56" : "min-h-64 md:min-h-80",
-                  ],
-                },
-                [
-                  h(
-                    "span",
-                    {
-                      class: "text-3xl text-portfolio-muted/40",
-                      "aria-hidden": "true",
-                    },
-                    "▧",
-                  ),
-                  h(
-                    "p",
-                    { class: "mt-4 text-sm font-semibold text-portfolio-ink" },
-                    props.image.label,
-                  ),
-                  h(
-                    "p",
-                    {
-                      class:
-                        "mt-2 max-w-sm text-xs leading-6 text-portfolio-muted",
-                    },
-                    props.image.hint,
-                  ),
-                  h(
-                    "p",
-                    { class: "mt-3 text-xs text-portfolio-muted" },
-                    "Image placeholder — add a file path in projects.js",
-                  ),
-                ],
-              ),
-        ],
-      );
   },
 });
 
