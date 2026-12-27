@@ -238,7 +238,7 @@
 
 <script setup>
 import { computed } from "vue";
-import { projects } from "~/data/project.js";
+import { projects } from "~/data/projects.js";
 import {
   PanelsTopLeft,
   Figma,
