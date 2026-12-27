@@ -238,7 +238,7 @@
 
 <script setup>
 import { computed } from "vue";
-import { projects } from "~/data/energy-saving-label-no-5/energy-saving-label-no-5";
+import { projects } from "~/data/project.js";
 import {
   PanelsTopLeft,
   Figma,
@@ -255,15 +255,11 @@ definePageMeta({
 
 useSeoMeta({
   title: "HK's Portfolio",
-
   description:
     "Portfolio of Thanyarat (Heangkung), UX/UI Designer and Front-end Developer.",
-
   ogTitle: "HK's Portfolio",
-
   ogDescription:
     "Explore UX/UI design and front-end development projects by Thanyarat (Heangkung).",
-
   ogType: "website",
 });
 
