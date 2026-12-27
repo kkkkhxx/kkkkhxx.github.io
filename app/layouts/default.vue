@@ -8,4 +8,7 @@
 
     <AppFooter variant="dark" />
   </div>
+
+  <!-- Back to Top -->
+  <BaseBackToTop />
 </template>

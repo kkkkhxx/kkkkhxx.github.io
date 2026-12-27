@@ -278,15 +278,8 @@
           <!-- ====================================== -->
           <div class="mt-12 md:mt-16">
             <div class="mb-5 flex items-center gap-3">
-              <span
-                class="flex h-9 w-9 items-center justify-center rounded-full bg-portfolio-surface text-xs font-semibold"
-              >
-                02
-              </span>
-
               <h4 class="text-lg font-semibold">Interactive Prototype Demo</h4>
             </div>
-
             <BaseVideoSlot :video="detail.userflow.example.video" />
           </div>
         </div>
@@ -334,15 +327,5 @@ const SectionTitle = defineComponent({
         ),
       ]);
   },
-});
-
-useSeoMeta({
-  title: "Energy Saving Label No. 5 System | HK's Portfolio",
-  description:
-    "UX/UI design and front-end development for the Energy Saving Label No. 5 application management system at Course Square.",
-  ogTitle: "Energy Saving Label No. 5 System",
-  ogDescription:
-    "A digital platform for Thailand's Energy Saving Label No. 5 application process.",
-  ogType: "article",
 });
 </script>

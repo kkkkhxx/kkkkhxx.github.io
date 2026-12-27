@@ -10,7 +10,7 @@
       class="mx-auto grid w-full max-w-7xl grid-cols-1 gap-12 px-5 py-14 sm:px-8 md:grid-cols-2 lg:grid-cols-4 lg:px-12 lg:py-16"
     >
       <!-- Brand -->
-      <div class="lg:col-span-2">
+      <div class="lg:col-span-3">
         <NuxtLink to="/" class="mb-3 inline-flex items-center gap-2">
           <img
             src="/images/logo.svg"
@@ -18,9 +18,7 @@
             class="h-8 w-8 rounded-full object-cover"
           />
 
-          <span class="text-base tracking-tight">
-            HK's Portfolio
-          </span>
+          <span class="text-base tracking-tight"> HK's Portfolio </span>
         </NuxtLink>
 
         <p class="max-w-sm text-sm leading-relaxed" :class="mutedTextClass">
@@ -74,13 +72,36 @@
               <path d="m2 6 10 7 10-7" />
             </svg>
           </a>
+
+          <!-- Phone -->
+          <a
+            href="tel:+66909964010"
+            aria-label="Call 090-996-4010"
+            title="090-996-4010"
+            class="transition-opacity hover:opacity-60"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 11.19 18a19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 3.18 2 2 0 0 1 4.08 1h3a2 2 0 0 1 2 1.72c.12.96.35 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.04 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.56 2.81.68A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+          </a>
         </div>
       </div>
 
       <!-- Learn More -->
       <div>
-        <h3 class="mb-5 text-sm font-semibold">Learn more</h3>
-
         <ul class="space-y-3">
           <li v-for="item in learnMoreLinks" :key="item.to">
             <NuxtLink
@@ -90,35 +111,6 @@
             >
               {{ item.label }}
             </NuxtLink>
-          </li>
-        </ul>
-      </div>
-
-      <!-- Support -->
-      <div>
-        <h3 class="mb-5 text-sm font-semibold">Support</h3>
-
-        <ul class="space-y-3">
-          <li>
-            <a
-              href="mailto:thanyarat.wut.work@gmail.com"
-              class="text-sm transition-colors hover:opacity-70"
-              :class="mutedTextClass"
-            >
-              Contact
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="https://github.com/kkkkhxx"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-sm transition-colors hover:opacity-70"
-              :class="mutedTextClass"
-            >
-              GitHub
-            </a>
           </li>
         </ul>
       </div>
