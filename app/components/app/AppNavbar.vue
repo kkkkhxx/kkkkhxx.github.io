@@ -120,7 +120,7 @@ const navigation = [
   },
   {
     label: "About Me",
-    to: "/about-me",
+    to: "/about",
   },
   {
     label: "Projects",
