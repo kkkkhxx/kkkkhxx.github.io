@@ -245,31 +245,31 @@ export const projects = [
     },
   },
 
-  // ======================================
-  // PROJECT 02: SADUAKSAK
-  // ======================================
-  {
-    id: 2,
-    slug: "saduaksak",
-    title: "SaduakSak Mobile Application",
-    description:
-      "A laundry tracking application featuring real-time machine monitoring and a standardized set of rules for handling laundry left in machines.",
-    image: "/images/projects/saduaksak.svg",
-    to: "/projects/saduaksak",
-    featured: true,
-  },
+  // // ======================================
+  // // PROJECT 02: SADUAKSAK
+  // // ======================================
+  // {
+  //   id: 2,
+  //   slug: "saduaksak",
+  //   title: "SaduakSak Mobile Application",
+  //   description:
+  //     "A laundry tracking application featuring real-time machine monitoring and a standardized set of rules for handling laundry left in machines.",
+  //   image: "/images/projects/saduaksak.svg",
+  //   to: "/projects/saduaksak",
+  //   featured: true,
+  // },
 
-  // ======================================
-  // PROJECT 03: TAXMAI
-  // ======================================
-  {
-    id: 3,
-    slug: "taxmai",
-    title: "TaxMai Mobile Application",
-    description:
-      "A personal tax assistant application that helps users calculate their taxes and manage tax deductions.",
-    image: "/images/projects/taxmai.svg",
-    to: "/projects/taxmai",
-    featured: true,
-  },
+  // // ======================================
+  // // PROJECT 03: TAXMAI
+  // // ======================================
+  // {
+  //   id: 3,
+  //   slug: "taxmai",
+  //   title: "TaxMai Mobile Application",
+  //   description:
+  //     "A personal tax assistant application that helps users calculate their taxes and manage tax deductions.",
+  //   image: "/images/projects/taxmai.svg",
+  //   to: "/projects/taxmai",
+  //   featured: true,
+  // },
 ];
