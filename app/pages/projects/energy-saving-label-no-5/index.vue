@@ -3,63 +3,8 @@
     <BaseBreadcrumb :items="breadcrumbs" />
 
     <!-- 01 / HERO -->
-    <section
-      class="mx-auto max-w-6xl px-5 pb-2 pt-16 text-center sm:px-8 md:pb-10 md:pt-24"
-    >
-      <p class="text-sm text-portfolio-muted">{{ detail.date }}</p>
-      <h1
-        class="mx-auto mt-6 max-w-4xl text-4xl font-bold leading-[1.1] tracking-tight text-black sm:text-5xl md:text-6xl"
-      >
-        {{ project.title }}
-      </h1>
-      <p class="mt-5 text-sm text-portfolio-muted md:text-base">
-        {{ detail.subtitle }}
-      </p>
-      <div class="mx-auto mt-12 max-w-5xl md:mt-16">
-        <img
-          :src="detail.cover"
-          :alt="`${project.title} cover`"
-          class="h-auto w-full object-contain"
-        />
-      </div>
-      <div
-        class="mt-10 grid gap-5 border-y border-portfolio-border py-6 text-left sm:grid-cols-3"
-      >
-        <!-- Role -->
-        <div>
-          <p class="text-xs text-portfolio-muted">Role</p>
-          <p class="mt-2 text-sm font-semibold">{{ detail.role }}</p>
-        </div>
-
-        <!-- Company -->
-        <div>
-          <p class="text-xs text-portfolio-muted">Company</p>
-          <p class="mt-2 text-sm font-semibold">{{ detail.organization }}</p>
-        </div>
-
-        <!-- Timeline -->
-        <div>
-          <p class="text-xs text-portfolio-muted">Timeline</p>
-          <p class="mt-2 text-sm font-semibold">{{ detail.date }}</p>
-        </div>
-
-        <!-- Tools & Technologies -->
-        <div class="sm:col-span-3">
-          <p class="text-xs text-portfolio-muted">Tools & Technologies</p>
-
-          <div class="mt-2 flex flex-wrap gap-3">
-            <span
-              v-for="tool in detail.tools"
-              :key="tool"
-              class="whitespace-nowrap rounded-full border border-portfolio-border px-2 py-1 text-sm"
-            >
-              {{ tool }}
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <BaseProjectHero :project="project" :detail="detail" />
+    
     <main class="mx-auto max-w-5xl px-5 pb-24 sm:px-8 md:pb-32">
       <!-- 02 / ABOUT -->
       <section class="py-12 md:py-20">
@@ -82,7 +27,7 @@
             >{{ actor }}</span
           >
         </div>
-        <BaseImageSlot class="mt-10 p-4" :image="detail.gallery.overview" />
+        <BaseImageSlot class="mt-10" :image="detail.gallery.overview" />
       </section>
 
       <!-- 03 / PROBLEM -->
@@ -109,7 +54,7 @@
             </p>
           </article>
         </div>
-        <BaseImageSlot class="mt-8 p-4" :image="detail.gallery.painPoints" />
+        <BaseImageSlot class="mt-8" :image="detail.gallery.painPoints" />
       </section>
 
       <!-- 04 / OBJECTIVES -->
@@ -159,7 +104,7 @@
             </ul>
           </article>
         </div>
-        <BaseImageSlot class="mt-10 p-4" :image="detail.gallery.prototype" />
+        <BaseImageSlot class="mt-10" :image="detail.gallery.prototype" />
       </section>
 
       <!-- 06 / CHALLENGES -->
@@ -270,7 +215,7 @@
             <div class="mb-5 flex items-center gap-3">
               <h4 class="text-lg font-semibold">User Flow Diagram</h4>
             </div>
-            <BaseImageSlot class="p-4" :image="detail.userflow.example.image" />
+            <BaseImageSlot :image="detail.userflow.example.image" />
           </div>
 
           <!-- ====================================== -->

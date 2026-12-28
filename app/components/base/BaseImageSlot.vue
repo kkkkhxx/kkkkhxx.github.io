@@ -8,7 +8,7 @@
       :src="image.src"
       :alt="image.label || 'Project image'"
       loading="lazy"
-      class="h-auto w-full object-contain"
+      class="h-auto w-full object-contain p-4"
     />
 
     <!-- Placeholder -->

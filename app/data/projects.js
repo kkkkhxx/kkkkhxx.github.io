@@ -8,12 +8,15 @@ export const projects = [
     image: "/images/projects/energy-saving-label-no-5/energy-saving-hero.svg",
     role: "UX/UI Designer & Front-end Developer",
     to: "/projects/energy-saving-label-no-5",
-    technologies: [
+    tools: [
       "Figma",
       "Flowbite",
+      "Google Sheets",
       "Nuxt.js",
       "Tailwind CSS",
       "JavaScript",
+      "ClickUp",
+      "Google Chat",
     ],
     featured: true,
 
@@ -192,14 +195,6 @@ export const projects = [
       // ======================================
       // 09. PROJECT GALLERY
       // ======================================
-      // ใช้ร่วมกับ BaseImageSlot.vue
-      //
-      // หากยังไม่มีรูปภาพ:
-      // src: ""
-      //
-      // เมื่อมีรูปภาพ:
-      // src: "/images/projects/..."
-      // ======================================
       gallery: {
         // --------------------------------------
         // ABOUT PROJECT
@@ -209,7 +204,6 @@ export const projects = [
           label: "Use Case Diagram",
           hint: "Suggested: a wide screenshot showing the main interface",
         },
-
         // --------------------------------------
         // PROBLEM STATEMENT
         // --------------------------------------
@@ -218,7 +212,6 @@ export const projects = [
           label: "Previous process / problem context",
           hint: "Suggested: a before-process diagram or anonymized workflow",
         },
-
         // --------------------------------------
         // MY ROLE & RESPONSIBILITIES
         // --------------------------------------
@@ -227,7 +220,6 @@ export const projects = [
           label: "Figma prototype",
           hint: "Suggested: a collage of key prototype screens",
         },
-
         // --------------------------------------
         // USER FLOW (OPTIONAL)
         // --------------------------------------
@@ -236,7 +228,6 @@ export const projects = [
           label: "Application user flow",
           hint: "Suggested: the full user-flow diagram",
         },
-
         // --------------------------------------
         // KEY DESIGN SOLUTION 01
         // --------------------------------------
@@ -245,7 +236,6 @@ export const projects = [
           label: "Tab-based application interface",
           hint: "Suggested: screenshot showing the application stages",
         },
-
         // --------------------------------------
         // KEY DESIGN SOLUTION 02
         // --------------------------------------
@@ -254,30 +244,15 @@ export const projects = [
           label: "Interfaces for different user roles",
           hint: "Suggested: two or three screens side by side",
         },
-
         // --------------------------------------
         // KEY DESIGN SOLUTION 03
         // --------------------------------------
         quota: {
-          src: "",
+          src: "/images/projects/energy-saving-label-no-5/additional-label-quota-flow.svg",
           label: "Additional label quota flow",
-          hint: "Suggested: the additional-quota request screen",
+          hint: "Suggested: the additional-quota userflow",
         },
       },
-
-      // ======================================
-      // 10. TOOLS & TECHNOLOGIES
-      // ======================================
-      tools: [
-        "Figma",
-        "Flowbite",
-        "Google Sheets",
-        "Nuxt.js",
-        "Tailwind CSS",
-        "JavaScript",
-        "ClickUp",
-        "Google Chat",
-      ],
     },
   },
 
